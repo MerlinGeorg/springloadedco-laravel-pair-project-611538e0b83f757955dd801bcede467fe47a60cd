@@ -13,7 +13,7 @@ This is a straightforward project which involves a form submission on a single p
 
 The goal of this project is to complete the integration between the frontend and the backend for the form submission. Here's the current state of the repo:
 
-- There's a React form being rendered at the root URL: `/`
+- There's a React form being rendered at the root URL: `/` 
 - The form doesn't do anything upon submission, no handlers have been setup
 - There is no backend endpoint created yet
 
@@ -37,3 +37,7 @@ When you've accomplished that functionality, consider what else would you do to 
 - `npm install`
 - `php artisan key:generate`
 - Serve the site however you normally serve your Laravel apps (Valet, Artisan Serve, etc)
+
+## screen recording
+https://drive.google.com/file/d/1UV6dkSRM61mQqcttYt-4EqZY_A3b0_2s/view?usp=sharing
+https://drive.google.com/file/d/1EnFfvmrPLZce1DPmWqo9I4mIqGl1KbW0/view?usp=sharing
